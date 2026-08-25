@@ -2,7 +2,7 @@ import { useState } from "react";
 import "./App.css";
 
 import Main from "./Component/Main";
-import Sidebar from "./Component/Sidebar";
+import Sidebar from "./Component/Sidebarsssssssss";
 import { Route, Router, Routes } from "react-router-dom";
 import History from "./Component/History";
 import Settings from "./Component/Settings";
